@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Expense Tracker</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: oldlace;
+        }
+
+        .container {
+            width: 100%;
+            /* margin: 20px; */
+        }
+
+        .header {
+
+            background-image: url("https://plus.unsplash.com/premium_photo-1729029731689-16e7989704b8?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            padding: 40px 20px;
+            margin: 10px;
+            border-radius: 8px;
+            color: white;
+
+        }
+
+        .header h1 {
+            color: black;
+
+        }
+
+        .header p {
+
+            margin: 5px;
+            color: #f4ecec;
+        }
+
+        .summary {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px
+        }
+
+        .card {
+
+            background-color: white;
+            width: 30%;
+            height: 100px;
+            padding: 20px;
+            margin: 20px;
+            border: 1px solid whitesmoke;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+
+            margin: 0;
+            color: #333;
+
+        }
+
+        .card p {
+
+            font-size: 15px;
+        }
+
+        .categories {
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 8px;
+        }
+
+        .category-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            border: 1px solid whitesmoke;
+        }
+
+        .transactions {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .transaction-card {
+            border: 1px solid whitesmoke;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 6px;
+        }
+
+        .transaction-card h4 {
+            margin: 0 0 5px 0;
+        }
+
+        .transaction-card span {
+            color: #555;
+            font-size: 14px;
+        }
+
+        .amount {
+            font-weight: bold;
+            margin: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- 1. Header Section -->
+
+        <div class="header">
+
+            <h1>My Expense Tracker</h1>
+            <p>Track Your Monthly Spending</p>
+
+        </div>
+
+        <!-- 2. Summary Cards Section -->
+
+        <div class="summary">
+            <div class="card">
+                <h3>Total Spent</h3>
+                <p>$18,000</p>
+            </div>
+
+            <div class="card">
+                <h3>Highest Category</h3>
+                <p>Shopping</p>
+            </div>
+
+            <div class="card">
+                <h3>Current Amount</h3>
+                <p>February 2026</p>
+            </div>
+
+        </div>
+
+        <!-- 3. Expense Categories Section -->
+
+
+        <div class="categories">
+            <h3>Expense categories</h3>
+
+            <div class="category-item">
+                <span>Food</span>
+                <span>$400</span>
+            </div>
+
+            <div class="category-item">
+                <span>Transport</span>
+                <span>$700</span>
+            </div>
+
+            <div class="category-item">
+                <span>Shopping</span>
+                <span>$500</span>
+            </div>
+
+            <div class="category-item">
+                <span>Entertainment</span>
+                <span>$300</span>
+            </div>
+
+        </div>
+
+        <!-- 4. Recent Transactions Section -->
+
+        <div class="transactions">
+            <h3>Recent Transactions</h3>
+
+            <div class="transaction-card">
+                <h4>Grocery Shopping</h4>
+                <span>05 Jan 2026</span>
+                <div class="amount">$40</div>
+            </div>
+
+            <div class="transaction-card">
+                <h4>Online Shopping</h4>
+                <span>19 Jan 2026</span>
+                <div class="amount">$80</div>
+            </div>
+
+            <div class="transaction-card">
+                <h4>Movie Tickets</h4>
+                <span>01 Feb 2026</span>
+                <div class="amount">$60</div>
+            </div>
+
+        </div>
+
+    </div>
+</body>
+
+</html>
